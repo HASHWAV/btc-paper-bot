@@ -1,0 +1,45 @@
+name: BTC paper bot
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "run, backtest or test-message"
+        default: "run"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: btc-paper-bot
+  cancel-in-progress: false
+
+jobs:
+  bot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run bot
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          MODE="${{ github.event.inputs.mode }}"
+          if [ "$MODE" = "backtest" ]; then
+            python bot.py backtest 120
+          else
+            python bot.py "${MODE:-run}"
+          fi
+      - name: Save state
+        if: github.event.inputs.mode != 'backtest'
+        run: |
+          git config user.name "btc-paper-bot"
+          git config user.email "btc-paper-bot@users.noreply.github.com"
+          git add state.json
+          git diff --cached --quiet || (git commit -m "bot state" && git pull --rebase && git push)
