@@ -1,0 +1,23 @@
+{
+ "started": 1798113173,
+ "last_bar": 1798112700,
+ "chat_id": null,
+ "last_summary": null,
+ "accounts": {
+  "A": {
+   "balance": 100.0,
+   "trades": [],
+   "pos": null,
+   "losses_today": 0,
+   "loss_day": null
+  },
+  "B": {
+   "balance": 100.0,
+   "trades": [],
+   "pos": null,
+   "losses_today": 0,
+   "loss_day": null
+  }
+ },
+ "start_price": 48186.57
+}
