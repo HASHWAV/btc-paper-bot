@@ -1,6 +1,6 @@
 {
  "started": 1798113173,
- "last_bar": 1798338000,
+ "last_bar": 1798362600,
  "chat_id": null,
  "last_summary": "2026-12-26",
  "accounts": {
@@ -114,8 +114,8 @@
     "tp": 49960.6954,
     "sl": 48853.1923
    },
-   "losses_today": 1,
-   "loss_day": "2026-12-26"
+   "losses_today": 0,
+   "loss_day": "2026-12-27"
   },
   "B": {
    "balance": 101.2297,
@@ -205,8 +205,8 @@
     "tp": 50367.855,
     "sl": 48886.4475
    },
-   "losses_today": 1,
-   "loss_day": "2026-12-26"
+   "losses_today": 0,
+   "loss_day": "2026-12-27"
   }
  },
  "start_price": 48186.57
