@@ -1,11 +1,11 @@
 {
  "started": 1798113173,
- "last_bar": 1798653000,
+ "last_bar": 1798672800,
  "chat_id": null,
  "last_summary": "2026-12-29",
  "accounts": {
   "A": {
-   "balance": 103.4993,
+   "balance": 102.6196,
    "trades": [
     {
      "dir": 1,
@@ -193,20 +193,25 @@
      "pnl": -0.8873,
      "why": "Stop loss",
      "balance": 103.4993
+    },
+    {
+     "dir": 1,
+     "entry": 48556.1,
+     "exit": 48191.93,
+     "t_in": 1798614300,
+     "t_out": 1798654500,
+     "pct": -0.85,
+     "pnl": -0.8797,
+     "why": "Stop loss",
+     "balance": 102.6196
     }
    ],
-   "pos": {
-    "dir": 1,
-    "entry": 48556.1,
-    "t": 1798614300,
-    "tp": 49284.44149999999,
-    "sl": 48191.92925
-   },
-   "losses_today": 1,
+   "pos": null,
+   "losses_today": 2,
    "loss_day": "2026-12-30"
   },
   "B": {
-   "balance": 98.7502,
+   "balance": 100.6265,
    "trades": [
     {
      "dir": 1,
@@ -361,15 +366,20 @@
      "pnl": -1.0983,
      "why": "Stop loss",
      "balance": 98.7502
+    },
+    {
+     "dir": 1,
+     "entry": 48556.1,
+     "exit": 49527.22,
+     "t_in": 1798614300,
+     "t_out": 1798668900,
+     "pct": 1.9,
+     "pnl": 1.8763,
+     "why": "Take profit",
+     "balance": 100.6265
     }
    ],
-   "pos": {
-    "dir": 1,
-    "entry": 48556.1,
-    "t": 1798614300,
-    "tp": 49527.222,
-    "sl": 48070.539
-   },
+   "pos": null,
    "losses_today": 1,
    "loss_day": "2026-12-30"
   }
