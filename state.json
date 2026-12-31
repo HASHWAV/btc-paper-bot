@@ -1,8 +1,8 @@
 {
  "started": 1798113173,
- "last_bar": 1798672800,
+ "last_bar": 1798688700,
  "chat_id": null,
- "last_summary": "2026-12-29",
+ "last_summary": "2026-12-30",
  "accounts": {
   "A": {
    "balance": 102.6196,
@@ -379,7 +379,13 @@
      "balance": 100.6265
     }
    ],
-   "pos": null,
+   "pos": {
+    "dir": 1,
+    "entry": 50844.18,
+    "t": 1798684500,
+    "tp": 51861.0636,
+    "sl": 50335.7382
+   },
    "losses_today": 1,
    "loss_day": "2026-12-30"
   }
