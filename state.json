@@ -1,6 +1,6 @@
 {
  "started": 1798113173,
- "last_bar": 1798762500,
+ "last_bar": 1798788000,
  "chat_id": null,
  "last_summary": "2026-12-30",
  "accounts": {
@@ -228,9 +228,15 @@
      "balance": 100.8824
     }
    ],
-   "pos": null,
-   "losses_today": 2,
-   "loss_day": "2026-12-31"
+   "pos": {
+    "dir": -1,
+    "entry": 49119.18,
+    "t": 1798780500,
+    "tp": 48382.3923,
+    "sl": 49487.57385
+   },
+   "losses_today": 0,
+   "loss_day": "2027-01-01"
   },
   "B": {
    "balance": 98.4249,
@@ -423,9 +429,15 @@
      "balance": 98.4249
     }
    ],
-   "pos": null,
-   "losses_today": 2,
-   "loss_day": "2026-12-31"
+   "pos": {
+    "dir": -1,
+    "entry": 49119.18,
+    "t": 1798780500,
+    "tp": 48136.7964,
+    "sl": 49610.3718
+   },
+   "losses_today": 0,
+   "loss_day": "2027-01-01"
   }
  },
  "start_price": 48186.57
