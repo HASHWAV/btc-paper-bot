@@ -1,11 +1,11 @@
 {
  "started": 1798113173,
- "last_bar": 1798840800,
+ "last_bar": 1798857300,
  "chat_id": null,
- "last_summary": "2026-12-30",
+ "last_summary": "2027-01-01",
  "accounts": {
   "A": {
-   "balance": 102.8452,
+   "balance": 101.971,
    "trades": [
     {
      "dir": 1,
@@ -259,10 +259,21 @@
      "pnl": 1.42,
      "why": "Take profit",
      "balance": 102.8452
+    },
+    {
+     "dir": -1,
+     "entry": 46944.39,
+     "exit": 47296.47,
+     "t_in": 1798852200,
+     "t_out": 1798857600,
+     "pct": -0.85,
+     "pnl": -0.8742,
+     "why": "Stop loss",
+     "balance": 101.971
     }
    ],
    "pos": null,
-   "losses_today": 1,
+   "losses_today": 2,
    "loss_day": "2027-01-01"
   },
   "B": {
@@ -467,7 +478,13 @@
      "balance": 100.295
     }
    ],
-   "pos": null,
+   "pos": {
+    "dir": -1,
+    "entry": 46944.39,
+    "t": 1798852200,
+    "tp": 46005.502199999995,
+    "sl": 47413.8339
+   },
    "losses_today": 0,
    "loss_day": "2027-01-01"
   }
